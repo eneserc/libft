@@ -6,11 +6,9 @@
 /*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 00:00:00 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/01 18:48:08 by bilaerca         ###   ########.fr       */
+/*   Updated: 2026/12/09 18:11:18 by bilaerca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
-#include "libft.h"
 
 int	ft_isprint(int c)
 {

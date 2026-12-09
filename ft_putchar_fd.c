@@ -6,11 +6,11 @@
 /*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 00:00:00 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/01 19:09:19 by bilaerca         ###   ########.fr       */
+/*   Updated: 2026/12/09 18:12:39 by bilaerca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "libft.h"
+#include "unistd.h"
 
 void	ft_putchar_fd(char c, int fd)
 {

@@ -10,7 +10,7 @@
 #                                                                             #
 # **************************************************************************  #
 
-# NOT: NAME, make çalıştırılınca oluşacak kütüphanenin dosya adıdır.
+
 NAME = libft.a
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
@@ -28,16 +28,15 @@ OBJS = $(SRCS:.c=.o)
 
 all: $(NAME)
 
-# NOT: ar, derlenen .o dosyalarını tek bir .a dosyasında birleştirir.
+
 $(NAME): $(OBJS)
 	$(AR) $(ARFLAGS) $@ $(OBJS)
 
-# NOT: Her .c dosyasından aynı adlı bir .o dosyası derlenir.
+
 %.o: %.c libft.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
-# NOT: clean .o dosyalarını, fclean ayrıca kütüphaneyi siler.
-# NOT: re eski derlemeyi temizleyip baştan derler.
+
 clean:
 	rm -f $(OBJS)
 

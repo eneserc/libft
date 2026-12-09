@@ -6,13 +6,11 @@
 /*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 00:00:00 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/01 18:48:05 by bilaerca         ###   ########.fr       */
+/*   Updated: 2026/12/09 19:08:55 by bilaerca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-
-/* NOT: c bir harf veya rakamsa 1, diğer durumlarda 0 döndür. */
 
 int	ft_isalnum(int c)
 {

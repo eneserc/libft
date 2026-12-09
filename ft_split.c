@@ -6,7 +6,7 @@
 /*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 09:21:51 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/03 11:04:34 by bilaerca         ###   ########.fr       */
+/*   Updated: 2026/12/05 20:58:07 by bilaerca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,7 +50,7 @@ char	**ft_split(char const *s, char c)
 	size_t	i;
 	size_t	len;
 
-	count = word_count(s, c);
+	count = count_words(s, c);
 	dst = malloc((count + 1) * sizeof(*dst));
 	if (!dst)
 		return (NULL);

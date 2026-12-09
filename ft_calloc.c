@@ -6,16 +6,13 @@
 /*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 00:00:00 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/01 18:48:03 by bilaerca         ###   ########.fr       */
+/*   Updated: 2026/12/09 19:08:47 by bilaerca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 #include <stdint.h>
 #include <stdlib.h>
-
-/* NOT: Çarpma taşacaksa NULL döndür. Boyut 0 ise 1 bayt al. */
-/* NOT: malloc başarılı olursa ayrılan alanı sıfırla ve adresini döndür. */
 
 void	*ft_calloc(size_t count, size_t size)
 {
