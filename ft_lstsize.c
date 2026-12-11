@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstsize.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 11:40:28 by bilaerca          #+#    #+#             */
 /*   Updated: 2026/12/09 18:11:04 by bilaerca         ###   ########.fr       */

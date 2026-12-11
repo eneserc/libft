@@ -3,7 +3,7 @@
 /*                                                        :::      ::::::::   */
 /*   ft_atoi.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 00:00:00 by bilaerca          #+#    #+#             */
 /*   Updated: 2026/12/02 01:48:38 by bilaerca         ###   ########.fr       */

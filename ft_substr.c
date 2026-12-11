@@ -3,7 +3,7 @@
 /*                                                       :::      ::::::::    */
 /*   ft_substr.c                                       :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: bilaerca <bilaerca@student.42kocaeli.com.t#+#  +:+       +#+         */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/01 21:17:19 by bilaerca         #+#    #+#              */
 /*   Updated: 2026/12/01 21:46:03 by bilaerca        ###   ########.fr        */

@@ -3,7 +3,7 @@
 /*                                                       :::      ::::::::    */
 /*   ft_strjoin.c                                      :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: bilaerca <bilaerca@student.42kocaeli.com.t#+#  +:+       +#+         */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/01 20:56:57 by bilaerca         #+#    #+#              */
 /*   Updated: 2026/12/02 00:04:08 by bilaerca        ###   ########.fr        */

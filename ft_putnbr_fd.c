@@ -3,7 +3,7 @@
 /*                                                       :::      ::::::::    */
 /*   ft_putnbr_fd.c                                    :+:      :+:    :+:    */
 /*                                                   +:+ +:+         +:+      */
-/*   By: bilaerca <bilaerca@student.42kocaeli.com.t#+#  +:+       +#+         */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/01 19:17:44 by bilaerca         #+#    #+#              */
 /*   Updated: 2026/12/01 19:48:23 by bilaerca        ###   ########.fr        */

@@ -6,7 +6,7 @@
 /*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
 /*                                               +#+#+#+#+#+   +#+            */
 /*   Created: 2026/12/01 18:59:31 by bilaerca         #+#    #+#              */
-/*   Updated: 2026/12/09 19:22:58 by bilaerca        ###   ########.fr        */
+/*   Updated: 2026/12/11 11:54:09 by bilaerca        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,10 +15,10 @@
 
 void	ft_putstr_fd(char *s, int fd)
 {
-	if (!s)
-		return ;
 	size_t	a;
 
+	if (!s)
+		return ;
 	a = ft_strlen(s);
-	write(fd, &s, a);
+	write(fd, s, a);
 }

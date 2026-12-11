@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                        :::      ::::::::   */
-/*   ft_itoa.c                                          :+:      :+:    :+:   */
-/*                                                    +:+ +:+         +:+     */
-/*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
-/*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/03 08:37:48 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/03 09:21:39 by bilaerca         ###   ########.fr       */
+/*                                                       :::      ::::::::    */
+/*   ft_itoa.c                                         :+:      :+:    :+:    */
+/*                                                   +:+ +:+         +:+      */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
+/*                                               +#+#+#+#+#+   +#+            */
+/*   Created: 2026/12/03 08:37:48 by bilaerca         #+#    #+#              */
+/*   Updated: 2026/12/11 12:00:39 by bilaerca        ###   ########.fr        */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -34,13 +34,9 @@ char	*ft_itoa(int n)
 	char		*str;
 
 	num = n;
-	if (num < 0)
-	{
-		sgn = 1;
+	sgn = (num < 0);
+	if (sgn)
 		num = -num;
-	}
-	else
-		sgn = 0;
 	len = count_digits(num) + sgn;
 	str = (char *) malloc(len + 1);
 	if (!str)
@@ -49,7 +45,7 @@ char	*ft_itoa(int n)
 	while (len > sgn)
 	{
 		len--;
-		str[len - 1] = '0' + (num % 10);
+		str[len] = '0' + (num % 10);
 		num /= 10;
 	}
 	if (sgn == 1)
