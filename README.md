@@ -50,7 +50,3 @@ cc -Wall -Wextra -Werror -I. main.c libft.a -o example
 - [42 Libft subject](https://cdn.intra.42.fr/pdf/pdf/230534/en.subject.pdf)
 - [Linux C library manual pages](https://man7.org/linux/man-pages/dir_section_3.html)
 - [GNU Make manual](https://www.gnu.org/software/make/manual/)
-
-AI was used to explain and review memory and string routines, file-descriptor
-output, integer conversion, and linked-list exercises using worked examples.
-AI also assisted with drafting this README and updating the Makefile.
