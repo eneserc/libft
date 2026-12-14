@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   libft.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 00:00:00 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/09 18:12:02 by bilaerca         ###   ########.fr       */
+/*   Updated: 2026/12/14 10:10:57 by bilaerca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -39,7 +39,7 @@ char			*ft_strrchr(const char *s, int c);
 int				ft_strncmp(const char *s1, const char *s2, size_t n);
 void			*ft_memchr(const void *s, int c, size_t n);
 int				ft_memcmp(const void *s1, const void *s2, size_t n);
-char			*ft_strnstr(const char *src, const char *find, size_t len);
+char			*ft_strnstr(const char *big, const char *little, size_t len);
 int				ft_atoi(const char *s);
 void			*ft_calloc(size_t count, size_t size);
 char			*ft_strdup(const char *s);
@@ -62,7 +62,7 @@ void			ft_lstadd_back(t_list **lst, t_list *new);
 void			ft_lstdelone(t_list *lst, void (*del)(void *));
 void			ft_lstclear(t_list **lst, void (*del)(void *));
 void			ft_lstiter(t_list *lst, void (*f)(void *));
-t_list			*ft_lstmap(t_list *lst, void *(*f)(void *),
-					void (*del)(void *));
+t_list * ft_lstmap(t_list * lst, void * (*f)(void *),
+	void	(*del)(void *));
 
 #endif
