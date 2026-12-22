@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlcpy.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 00:00:00 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/09 18:16:31 by bilaerca         ###   ########.fr       */
+/*   Updated: 2026/12/22 16:34:08 by bilaerca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

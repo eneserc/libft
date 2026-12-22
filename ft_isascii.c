@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isascii.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 00:00:00 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/09 18:11:12 by bilaerca         ###   ########.fr       */
+/*   Updated: 2026/12/22 16:32:56 by bilaerca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 

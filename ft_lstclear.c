@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_lstclear.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bilaerca <bilaerca@student.42kocaeli.co>  #+#  +:+       +#+         */
+/*   By: bilaerca <bilaerca@student.42kocaeli.co    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/09 14:55:11 by bilaerca          #+#    #+#             */
-/*   Updated: 2026/12/09 15:01:13 by bilaerca         ###   ########.fr       */
+/*   Updated: 2026/12/22 16:33:19 by bilaerca         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
